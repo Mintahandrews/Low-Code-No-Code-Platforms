@@ -661,6 +661,23 @@ Low-Code/No-Code platforms are transforming software development by enabling rap
 
 ---
 
+#### [Kite](https://kite.new/)
+
+> Collaborative design canvas where your team and AI agents edit the same file
+
+**Key Features:**
+
+- Figma-class editing: frames, components, auto layout, prototyping
+- Hosted MCP server so Claude, ChatGPT, Cursor or Codex can draw real, editable layers
+- Real-time multiplayer editing with comments
+- Copy any frame as HTML, React or Tailwind, or copy to Figma
+- Browser, macOS and Windows apps
+
+**Pricing:** Free plan (unlimited editors, 3 files); Pro $16 per editor/month billed yearly
+**Best For:** Product teams designing UI alongside AI agents, design-to-code handoff
+
+---
+
 #### [Lingo](https://www.lingoapp.com/use-cases/design-system-manager/)
 
 > Design system management and sharing platform
