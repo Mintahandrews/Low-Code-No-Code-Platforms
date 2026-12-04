@@ -1874,6 +1874,23 @@ Low-Code/No-Code platforms are transforming software development by enabling rap
 
 ---
 
+#### [Kliv](https://kliv.dev/)
+
+> AI app builder — describe a web app in plain language and get a working, hosted app
+
+**Key Features:**
+
+- Database with row-level security, sign-in (passkeys, social login), file storage and email built in
+- Checkout, subscriptions, refunds and sales tax on your own Stripe account
+- Ask for changes in chat, or click anything in the live preview to edit it
+- Source code syncs to your own GitHub repository
+- MCP server for working on apps from Claude Code, Cursor or other MCP clients
+
+**Pricing:** Free plan with the whole platform and up to 25 apps; paid plans from $19/month
+**Best For:** Small businesses and non-technical founders who need sign-in and payments working from day one
+
+---
+
 ### 🔗 Integration Platforms
 
 #### Zapier
